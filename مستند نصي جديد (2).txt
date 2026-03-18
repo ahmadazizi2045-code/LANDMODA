@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LAND MODA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin:0;
+    font-family:Poppins;
+    background:#fff;
+    color:#000;
+}
+
+header {
+    display:flex;
+    justify-content:space-between;
+    padding:20px 40px;
+    border-bottom:1px solid #eee;
+}
+
+.logo {
+    font-weight:700;
+    font-size:22px;
+}
+
+nav a {
+    margin-left:20px;
+    text-decoration:none;
+    color:#000;
+}
+
+.hero {
+    padding:60px;
+    text-align:center;
+    background:#f8f8f8;
+}
+
+.hero h1 {
+    font-size:38px;
+}
+
+.btn {
+    background:black;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    margin-top:20px;
+    display:inline-block;
+}
+
+.products {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    padding:40px;
+}
+
+.card {
+    border:1px solid #eee;
+    padding:15px;
+    text-align:center;
+}
+
+.card img {
+    width:100%;
+}
+
+.price {
+    margin:10px 0;
+    font-weight:bold;
+}
+
+.badge {
+    background:black;
+    color:white;
+    padding:5px 10px;
+    font-size:12px;
+    display:inline-block;
+}
+
+.whatsapp {
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    padding:15px;
+    border-radius:50%;
+    color:#fff;
+    text-decoration:none;
+}
+
+footer {
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #eee;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">LAND MODA</div>
+</header>
+
+<section class="hero">
+    <h1>Toptan Giyim Tedarikçisi</h1>
+    <p>Trendyol satıcıları için özel üretim</p>
+    <a href="https://wa.me/905313155650" class="btn">WhatsApp ile Sipariş</a>
+</section>
+
+<section class="products">
+
+<div class="card">
+    <span class="badge">TOPTAN</span>
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+    <h3>Oversize T-Shirt</h3>
+    <div class="price">120₺ (Min:10)</div>
+    <a href="https://wa.me/905313155650?text=Oversize sipariş" class="btn">Sipariş Ver</a>
+</div>
+
+<div class="card">
+    <span class="badge">TOPTAN</span>
+    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+    <h3>Basic T-Shirt</h3>
+    <div class="price">100₺ (Min:10)</div>
+    <a href="https://wa.me/905313155650?text=Basic sipariş" class="btn">Sipariş Ver</a>
+</div>
+
+<div class="card">
+    <span class="badge">TOPTAN</span>
+    <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b">
+    <h3>Hoodie</h3>
+    <div class="price">180₺ (Min:5)</div>
+    <a href="https://wa.me/905313155650?text=Hoodie sipariş" class="btn">Sipariş Ver</a>
+</div>
+
+</section>
+
+<a href="https://wa.me/905313155650" class="whatsapp">💬</a>
+
+<footer>
+    <p>© LAND MODA 2026</p>
+</footer>
+
+</body>
+</html>
